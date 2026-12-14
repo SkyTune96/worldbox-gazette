@@ -1,0 +1,10 @@
+{
+  "name": "WorldBox Gazette",
+  "author": "SkyTune96",
+  "version": "0.1.0",
+  "description": "Records notable world events into a per-world chronicle and prints them as an in-game newspaper. Optional local-LLM tabloid writing.",
+  "iconPath": "icon.png",
+  "Dependencies": [],
+  "OptionalDependencies": [],
+  "IncompatibleWith": []
+}
