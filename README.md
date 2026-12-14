@@ -88,3 +88,7 @@ the template text stays and the edition line says "tabloid desk unavailable" (de
   (NML must have run once). This is only a compile check; NML compiles the shipped source in game.
 - `tools/make_icon.py` redraws `mod/icon.png` (needs Pillow).
 - Logs: `%USERPROFILE%/AppData/LocalLow/mkarpenko/WorldBox/Player.log`, lines start with `[NML]: [Gazette]`.
+
+## License
+
+MIT, see [LICENSE](LICENSE). WorldBox and NeoModLoader belong to their respective authors and are not included.
